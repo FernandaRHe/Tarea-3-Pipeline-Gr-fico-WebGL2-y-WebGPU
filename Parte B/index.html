@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T3 WebGPU — Parte B</title>
+    <style>
+        html, body {
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #0f0f1a;
+            font-family: monospace;
+        }
+        canvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+        #error {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ff6b6b;
+            font-size: 1.1rem;
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(0,0,0,0.7);
+            border-radius: 8px;
+            max-width: 480px;
+            display: none;
+        }
+        #error:not(:empty) { display: block; }
+    </style>
+</head>
+<body>
+    <canvas id="gpuCanvas"></canvas>
+    <div id="error"></div>
+
+    <!-- type="module" es obligatorio para top-level await en main.js -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
